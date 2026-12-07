@@ -82,8 +82,13 @@ export default function Task2Layout({ onBack }: { onBack: () => void }) {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#0d1110" },
-
+  container: {
+  flex: 1,
+  backgroundColor: "#0d1110",
+  width: "100%",
+  maxWidth: 480,
+  alignSelf: "center",
+},
   header: { margin: 12, padding: 14, borderRadius: 16, backgroundColor: "#243530" },
   badge: {
     alignSelf: "flex-start",
@@ -101,13 +106,16 @@ const styles = StyleSheet.create({
   body: { flex: 1 },
   bodyContent: { paddingHorizontal: 12, paddingBottom: 16 },
   hero: {
-    height: 520,
-    justifyContent: "space-between",
-    padding: 16,
-    borderRadius: 28,
-    overflow: "hidden",
-  },
-  heroImage: { borderRadius: 28 },
+  height: 520,
+  width: "100%",
+  alignSelf: "stretch",
+  justifyContent: "space-between",
+  padding: 16,
+  borderRadius: 28,
+  overflow: "hidden",
+},
+heroImage: { borderRadius: 28, resizeMode: "cover" },
+  
   backButton: {
     width: 40,
     height: 40,
