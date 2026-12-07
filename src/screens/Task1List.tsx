@@ -14,7 +14,7 @@ type Item = { id: string; title: string };
 
 const DATA: Item[] = Array.from({ length: 1000 }, (_, i) => ({
   id: String(i),
-  title: `Item number ${i + 1}`,
+  title: `Package ${i + 1}`,
 }));
 
 function Row({ title }: { title: string }) {
@@ -114,6 +114,6 @@ const styles = StyleSheet.create({
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderBottomColor: "#ccc",
   },
-  avatar: { width: 36, height: 36, borderRadius: 18, backgroundColor: "#c8102e", marginRight: 12 },
+  avatar: { width: 36, height: 36, borderRadius: 18, backgroundColor: "#10c829", marginRight: 12 },
   rowText: { fontSize: 16 },
 });
